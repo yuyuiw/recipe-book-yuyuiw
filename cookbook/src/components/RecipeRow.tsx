@@ -17,7 +17,7 @@ interface RecipeRowProps {
 
 const RecipeRow: React.FC<RecipeRowProps> = ({ recipe, onDelete, onToggleFavorite, onRecipeClick }) => {
   const handleIconClick = (e: React.MouseEvent) => {
-    e.stopPropagation(); // Prevent row click from firing
+    e.stopPropagation(); 
   };
 
   return (
